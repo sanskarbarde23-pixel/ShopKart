@@ -192,13 +192,15 @@ function Cart({ cart, dispatch }) {
                             ).toLocaleString("en-IN")}
                           </strong>
 
-                          <span className="original-price">
-                            ₹
-                            {Number(
-                              String(item.originalPrice)
-                                .replace(/,/g, "")
-                            ).toLocaleString("en-IN")}
-                          </span>
+                          {item.originalPrice && (
+                            <span className="original-price">
+                              ₹
+                              {Number(
+                                String(item.originalPrice)
+                                  .replace(/,/g, "")
+                              ).toLocaleString("en-IN")}
+                            </span>
+                          )}
 
                         </div>
 

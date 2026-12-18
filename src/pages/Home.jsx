@@ -1,101 +1,87 @@
 import React from "react";
-import Navbar from "../components/Navbar";
-import "./Home.css";
 import { useNavigate } from "react-router-dom";
-
+import "./Home.css";
 
 const products = [
   {
-    id: 1,
+    id: "home-1",
     name: "boAt Rockerz 450",
     category: "Electronics",
-    price: "1,599",
+    price: 1599,
     rating: 4.5,
     reviews: 1200,
-    image: "/images/products/headphones.png"
+    image: "/images/products/headphones.png",
   },
-
   {
-    id: 2,
+    id: "home-2",
     name: "Noise ColorFit Pro 4",
     category: "Electronics",
-    price: "2,999",
+    price: 2999,
     rating: 4.6,
     reviews: 2300,
-    image: "/images/products/noisefit.png"
+    image: "/images/products/noisefit.png",
   },
-
   {
-    id: 3,
+    id: "home-3",
     name: "Red Tape Sneakers",
     category: "Fashion",
     price: 2099,
     rating: 4.5,
     reviews: 890,
-    image: "/images/products/sneakers.png"
+    image: "/images/products/sneakers.png",
   },
-
   {
-    id: 4,
+    id: "home-4",
     name: "Levi's Jeans",
     category: "Fashion",
-    price: "2,099",
+    price: 2099,
     rating: 4.5,
     reviews: 890,
     image: "/images/products/jeans.png",
   },
-
   {
-    id: 5,
+    id: "home-5",
     name: "boAt Airdopes 141",
     category: "Electronics",
-    price: "1,299",
+    price: 1299,
     rating: 4.4,
     reviews: 3400,
     image: "/images/products/airdopes.png",
   },
-
   {
-    id: 6,
-    name: "Iphone 17 pro max",
+    id: "home-6",
+    name: "Iphone 18 pro max",
     category: "Electronics",
-    price: "1,24,000",
+    price: 254000,
     rating: 4.9,
     reviews: 2100,
     image: "/images/products/iphone.png",
   },
-
   {
-    id: 7,
-    name: "Men's Casual Shirt",
+    id: "home-7",
+    name: "Ferrari Official Jersey",
     category: "Fashion",
-    price: "899",
+    price: 9999,
     rating: 4.3,
     reviews: 760,
     image: "/images/products/ferrari.png",
   },
-
   {
-    id: 8,
+    id: "home-8",
     name: "Minimalist Table Lamp",
     category: "Home & Kitchen",
-    price: "1,199",
+    price: 1199,
     rating: 4.5,
     reviews: 540,
     image: "/images/products/lamp.png",
   },
-
 ];
 
-
-
-function Home({ userName }) {
-
+function Home({ dispatch }) {
   const navigate = useNavigate();
-  
+
   return (
     <>
-
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-content">
@@ -112,7 +98,10 @@ function Home({ userName }) {
           </p>
 
           <div className="hero-buttons">
-            <button className="shop-btn" onClick={() => navigate("/products")}>
+            <button
+              className="shop-btn"
+              onClick={() => navigate("/products")}
+            >
               Shop Now →
             </button>
             <button className="deal-btn">Explore Deals</button>
@@ -121,126 +110,81 @@ function Home({ userName }) {
           {/* Hero Benefits */}
           <div className="hero-benefits">
             <div className="benefit-item">
-              <img src="/icons/secure.png" />
+              <img src="/icons/secure.png" alt="Secure Payments" />
               <p>100% Secure Payments</p>
             </div>
 
             <div className="benefit-item">
-              <img src="/icons/clock.png" />
+              <img src="/icons/clock.png" alt="Easy Returns" />
               <p>7 Days Easy Returns</p>
             </div>
 
             <div className="benefit-item">
-              <img src="/icons/express-delivery.png" />
+              <img src="/icons/express-delivery.png" alt="Fast Delivery" />
               <p>Fast & Free Delivery</p>
             </div>
           </div>
         </div>
       </section>
 
-
-
-
       {/* Shop By Category */}
-
       <section className="category-section">
-
         <div className="section-heading">
           <h2>Shop by Category</h2>
 
-          <a href="#">
-            View All Categories →
-          </a>
+          <a href="#">View All Categories →</a>
         </div>
 
-
         <div className="category-list">
-
           <div className="category-card electronics">
-            <img
-              src="/images/category-electronics.png"
-              alt="Electronics"
-            />
-
+            <img src="/images/category-electronics.png" alt="Electronics" />
             <h3>Electronics</h3>
             <p>1200+ Products</p>
           </div>
 
-
           <div className="category-card fashion">
-            <img
-              src="/images/category-fashion.png"
-              alt="Fashion"
-            />
-
+            <img src="/images/category-fashion.png" alt="Fashion" />
             <h3>Fashion</h3>
             <p>1800+ Products</p>
           </div>
 
-
           <div className="category-card home-kitchen">
-            <img
-              src="/images/category-home.png"
-              alt="Home & Kitchen"
-            />
-
+            <img src="/images/category-home.png" alt="Home & Kitchen" />
             <h3>Home & Kitchen</h3>
             <p>950+ Products</p>
           </div>
-
 
           <div className="category-card beauty">
             <img
               src="/images/category-beauty.png"
               alt="Beauty & Personal Care"
             />
-
             <h3>Beauty & Personal Care</h3>
             <p>750+ Products</p>
           </div>
 
-
           <div className="category-card sports">
-            <img
-              src="/images/category-fitness.png"
-              alt="Sports & Fitness"
-            />
-
+            <img src="/images/category-fitness.png" alt="Sports & Fitness" />
             <h3>Sports & Fitness</h3>
             <p>600+ Products</p>
           </div>
 
-
           <div className="category-card books">
-            <img
-              src="/images/category-books.png"
-              alt="Books & Stationery"
-            />
-
+            <img src="/images/category-books.png" alt="Books & Stationery" />
             <h3>Books & Stationery</h3>
             <p>500+ Products</p>
           </div>
-
         </div>
-
       </section>
 
-
-
-
-
       {/* Trending Products */}
-      <section className="trending-products-section" id="trending">
-
-        <div className="trending-section-heading">
-
+      <section className="products-section" id="trending">
+        <div className="section-heading">
           <div className="trending-heading">
-
             <h2 className="trending-title">
               <span className="trending-icon">
                 <img src="/icons/trending.png" alt="Trending" />
               </span>
-
               <span>
                 Trending <strong>Now</strong>
               </span>
@@ -251,77 +195,50 @@ function Home({ userName }) {
             <p className="trending-subtitle">
               Most popular choices this week
             </p>
-
           </div>
 
-          <a href="/products" className="trending-view-products">
+          <a href="/products" className="view-products">
             View All Products <span>→</span>
           </a>
-
         </div>
 
-
-        <div className="trending-product-grid">
-
+        <div className="product-grid">
           {products.map((product) => (
-
-            <div
-              className="trending-product-card"
-              key={product.id}
-            >
-
-              <div className="trending-product-image">
-                <img
-                  src={product.image}
-                  alt={product.name}
-                />
+            <div className="product-card" key={product.id}>
+              <div className="product-image">
+                <img src={product.image} alt={product.name} />
               </div>
 
-              <div className="trending-product-details">
+              <div className="product-details">
+                <div className="product-meta">
+                  <span className="product-category">{product.category}</span>
 
-                <div className="trending-product-meta">
-
-                  <span className="trending-product-category">
-                    {product.category}
-                  </span>
-
-                  <span className="trending-product-rating">
+                  <span className="product-rating">
                     ⭐ {product.rating} ({product.reviews})
                   </span>
-
                 </div>
 
                 <h3>{product.name}</h3>
 
-                <div className="trending-product-price">
-                  ₹{product.price}
-                </div>
+                <div className="product-price">₹{product.price}</div>
 
-                <div className="trending-product-actions">
+                <div className="product-actions">
+                  <button className="buy-now-button">Buy Now</button>
 
-                  <button className="trending-buy-now-button">
-                    Buy Now
+                  <button
+                    className="cart-button"
+                    onClick={() =>
+                      dispatch({ type: "ADD_ITEM", payload: product })
+                    }
+                  >
+                    <img src="/icons/product-cart.png" alt="Cart" />
                   </button>
-
-                  <button className="trending-cart-button">
-                    <img
-                      src="/icons/product-cart.png"
-                      alt="Cart"
-                    />
-                  </button>
-
                 </div>
-
               </div>
-
             </div>
-
           ))}
-
         </div>
-
       </section>
-
     </>
   );
 }
